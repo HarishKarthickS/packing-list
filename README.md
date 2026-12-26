@@ -1,6 +1,6 @@
 # Kitbag
 
-PackPoint-style packing lists for trips. Next.js + TypeScript, data in `localStorage`. Not a cargo or freight planner.
+Packing lists for trips, built with Next.js and TypeScript. Trips and packed-item progress stay in `localStorage`.
 
 ## Run
 
@@ -49,4 +49,12 @@ First visit writes two trips:
 - `src/ui` — screens
 - `src/app` — routes
 
-MIT. Screenshot: `docs/screenshot.png`.
+## Preview
+
+![Kitbag trip packing list](docs/screenshot.png)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+Weather is a manually selected trip tag; the current app does not fetch a weather forecast.
